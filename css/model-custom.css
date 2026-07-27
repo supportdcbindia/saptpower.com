@@ -474,3 +474,26 @@ a.content-p{
   footer form .col-md-12 {
     padding: 0px;
 }
+
+.form1 .row {
+    margin-left: -8px;
+    margin-right: -8px;
+}
+
+.form1 .row > [class*="col-"] {
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.form1 .form-group {
+    margin-bottom: 15px;
+}
+
+.form1 textarea.form-control {
+    min-height: 110px;
+    resize: none;
+}
+
+.form1 .submitbutton {
+    width: 100%;
+}
