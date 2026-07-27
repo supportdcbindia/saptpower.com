@@ -77,7 +77,7 @@
 
 
 
-<div class="contact-details mb-3 mb-lx-5">
+<div class="contact-details mb-5 mb-lx-5">
     <div class="container">
         <div class="row">
             <div class="col-xl-12 col-lg-12 my-custom-modal">
