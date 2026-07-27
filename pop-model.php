@@ -133,15 +133,6 @@ $message = "Hello Team " . $companyname . ", I was going through your website an
                                         </div>
                                     </div>
 
-                                    <div class="col-lg-6 col-md-6 col-sm-12">
-                                        <div class="form-group has-feedback">
-                                            <div class="col-md-12">
-                                                <textarea class="form-control" name="message" id="message"
-                                                    placeholder="Requirement"></textarea>
-                                            </div>
-                                        </div>
-                                    </div>
-
                                     <!-- <div class="col-lg-6 col-md-6 col-sm-12">
                                         <div class="form-group has-feedback">
                                             <div class="col-md-12">
@@ -151,7 +142,17 @@ $message = "Hello Team " . $companyname . ", I was going through your website an
                                         </div>
                                     </div> -->
 
-                                    <div class="col-lg-6 col-md-6 col-sm-12">
+
+                                    <div class="col-lg-12 col-md-12 col-sm-12">
+                                        <div class="form-group has-feedback">
+                                            <div class="col-md-12">
+                                                <textarea class="form-control" name="message" id="message"
+                                                    placeholder="Requirement"></textarea>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-12 col-md-12 col-sm-12">
                                         <div class="form-group has-feedback">
                                             <div class="col-md-12">
                                                 <div class="row">
@@ -167,7 +168,7 @@ $message = "Hello Team " . $companyname . ", I was going through your website an
                                         </div>
                                     </div>
 
-                                    <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <div class="col-lg-12 col-md-12 col-sm-12">
                                         <div class="form-group has-feedback">
                                             <div class="col-md-12 col-sm-3 col-xs-12">
                                                 <input name="submit" class="submit submitbutton" type="submit"
