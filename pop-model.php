@@ -81,7 +81,7 @@ $message = "Hello Team " . $companyname . ", I was going through your website an
                                         </div>
                                     </div>
 
-                                    <div class="col-lg-6 col-md-6 col-sm-12">
+                                    <div class="col-lg-12 col-md-12 col-sm-12">
                                         <div class="form-group has-feedback">
                                             <div class="col-md-12">
                                                 <input name="email" id="email" type="text" placeholder="E-Mail Address"
@@ -156,11 +156,11 @@ $message = "Hello Team " . $companyname . ", I was going through your website an
                                         <div class="form-group has-feedback">
                                             <div class="col-md-12">
                                                 <div class="row">
-                                                    <div class="col-md-8 col position-relative">
+                                                    <div class="col-md-6 col position-relative">
                                                         <input name="captcha" id="captcha" placeholder="Captcha Code"
                                                             class="form-control" type="text">
                                                     </div>
-                                                    <div class="col-md-4 col">
+                                                    <div class="col-md-6 col">
                                                         <img src="captcha.php" class="capside">
                                                     </div>
                                                 </div>
