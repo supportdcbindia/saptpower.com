@@ -86,76 +86,109 @@
                     <h2>Feel free to write</h2>
                 </div>
                 <form class="form-horizontal form3" action="inquiry-action.php" method="post" novalidate="novalidate">
-                    <div class="form-group has-feedback">
-                        <div class="col-md-12">
-                            <input name="name" id="name" type="text" placeholder="Name" class="form-control">
-                        </div>
-                    </div>
-                    <div class="form-group has-feedback">
-                        <div class="col-md-12">
-                            <input name="cname" id="cname" type="text" placeholder="Company Name"
-                                class="form-control">
-                        </div>
-                    </div>
-                    <div class="form-group has-feedback">
-                        <div class="col-md-12">
-                            <input name="email" id="email" type="text" placeholder="E-Mail Address"
-                                class="form-control">
-                        </div>
-                    </div>
-                    <div class="form-group has-feedback class-feedback">
-                        <div class="col-md-12">
-                            <input name="city" id="city" type="text" placeholder="City" class="form-control">
-                        </div>
-                    </div>
-                    <div class="form-group has-feedback">
-                        <div class="col-md-12">
-                            <input name="number" id="number" type="tel" placeholder="Phone" maxlength="15"
-                                minlength="10" class="form-control number21">
-                        </div>
-                    </div>
-                    <div class="form-group has-feedback">
-                        <div class="col-md-12">
-                            <select class="form-control" name="application" id="application" required>
-                                <option value="">Select Application</option>
-                                <option value="Industrial">Industrial</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="form-group has-feedback">
-                        <div class="col-md-12">
-                            <select class="form-control" name="product" id="product" required>
-                                <option value="">Select Product</option>
-                                <option value="Online UPS">Online UPS</option>
-                                <option value="Voltage Stabilizer">Voltage Stabilizer</option>
-                                <option value="Isolation Transformer">Isolation Transformer</option>
-                                <option value="Electro Plating Rectifier">Electro Plating Rectifier</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="form-group has-feedback">
-                        <div class="col-md-12">
-                            <textarea class="form-control" name="message" id="message"
-                                placeholder="Requirement"></textarea>
-                        </div>
-                    </div>
-                    <div class="form-group has-feedback">
-                        <div class="col-md-12">
-                            <div class="row">
-                                <div class="col-md-8 col position-relative">
-                                    <input name="captcha" id="captcha" placeholder="Captcha Code" class="form-control"
-                                        type="text">
-                                </div>
-                                <div class="col-md-4 col">
-                                    <img src="captcha.php" class="capside">
+                    <div class="row">
+
+                        <div class="col-lg-6 col-md-6 col-sm-12">
+                            <div class="form-group has-feedback">
+                                <div class="col-md-12">
+                                    <input name="name" id="name" type="text" placeholder="Name" class="form-control">
                                 </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="form-group has-feedback">
-                        <div class="col-md-12 col-sm-3 col-xs-12">
-                            <input name="submit" class="submit submitbutton" type="submit" value="Submit Now!">
+
+                        <div class="col-lg-6 col-md-6 col-sm-12">
+                            <div class="form-group has-feedback">
+                                <div class="col-md-12">
+                                    <input name="cname" id="cname" type="text" placeholder="Company Name"
+                                        class="form-control">
+                                </div>
+                            </div>
                         </div>
+
+                        <div class="col-lg-12 col-md-12 col-sm-12">
+                            <div class="form-group has-feedback">
+                                <div class="col-md-12">
+                                    <input name="email" id="email" type="text" placeholder="E-Mail Address"
+                                        class="form-control">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-md-6 col-sm-12">
+                            <div class="form-group has-feedback class-feedback">
+                                <div class="col-md-12">
+                                    <input name="city" id="city" type="text" placeholder="City" class="form-control">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-md-6 col-sm-12">
+                            <div class="form-group has-feedback">
+                                <div class="col-md-12">
+                                    <input name="number" id="number" type="tel" placeholder="Phone" maxlength="15"
+                                        minlength="10" class="form-control number21">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-md-6 col-sm-12">
+                            <div class="form-group has-feedback">
+                                <div class="col-md-12">
+                                    <select class="form-control" name="application" id="application" required>
+                                        <option value="">Select Application</option>
+                                        <option value="Industrial">Industrial</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-md-6 col-sm-12">
+                            <div class="form-group has-feedback">
+                                <div class="col-md-12">
+                                    <select class="form-control" name="product" id="product" required>
+                                        <option value="">Select Product</option>
+                                        <option value="Online UPS">Online UPS</option>
+                                        <option value="Voltage Stabilizer">Voltage Stabilizer</option>
+                                        <option value="Isolation Transformer">Isolation Transformer</option>
+                                        <option value="Electro Plating Rectifier">Electro Plating Rectifier</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-12 col-md-12 col-sm-12">
+                            <div class="form-group has-feedback">
+                                <div class="col-md-12">
+                                    <textarea class="form-control" name="message" id="message"
+                                        placeholder="Requirement"></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-12 col-md-12 col-sm-12">
+                            <div class="form-group has-feedback">
+                                <div class="col-md-12">
+                                    <div class="row">
+                                        <div class="col-md-6 col position-relative">
+                                            <input name="captcha" id="captcha" placeholder="Captcha Code" class="form-control"
+                                                type="text">
+                                        </div>
+                                        <div class="col-md-6 col">
+                                            <img src="captcha.php" class="capside">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-12 col-md-12 col-sm-12">
+                            <div class="form-group has-feedback">
+                                <div class="col-md-12 col-sm-3 col-xs-12">
+                                    <input name="submit" class="submit submitbutton" type="submit" value="Submit Now!">
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
                 </form>
             </div>
