@@ -1,6 +1,12 @@
 RewriteEngine On 
-RewriteCond %{SERVER_PORT} 80 
-RewriteRule ^(.*)$ https://saptpower.com/$1 [R,L]
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^www\.saptpower\.com$ [NC]
+RewriteRule ^(.*)$ https://www.saptpower.com/$1 [R=301,L]
+
+
+RewriteCond %{THE_REQUEST} \s/+index\.php[\s?] [NC]
+RewriteRule ^index\.php$ https://www.saptpower.com/? [R=301,L]
+
 # Expire Headers
 <IfModule mod_expires.c>
   ExpiresActive on
